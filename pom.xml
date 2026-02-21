@@ -34,7 +34,6 @@
             <artifactId>IMU-RedissonToolkit</artifactId>
             <version>v0.0.1</version>
         </dependency>
-
     </dependencies>
 
     <build>
